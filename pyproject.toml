@@ -1,0 +1,5 @@
+[project]
+name = "ability_manager"
+version = "1"
+authors = [{ name = "ItzSmugg" }]
+description = "Ability register/unregister callback manager"
